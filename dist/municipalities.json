@@ -47149,11 +47149,22 @@
       },
       {
         "valid_from": "1871-12-31",
-        "valid_until": null,
+        "valid_until": "2026-12-03",
         "istat_code": "004133",
         "cadastral_code": "F385",
         "official_name": "Montà",
         "italian_name": "Montà",
+        "foreign_name": null,
+        "province_id": "prv-XYQ324",
+        "region_id": "reg-XJVQ9D"
+      },
+      {
+        "valid_from": "2026-12-04",
+        "valid_until": null,
+        "istat_code": "004133",
+        "cadastral_code": "F385",
+        "official_name": "Montà d'Alba",
+        "italian_name": "Montà d'Alba",
         "foreign_name": null,
         "province_id": "prv-XYQ324",
         "region_id": "reg-XJVQ9D"
@@ -53973,11 +53984,22 @@
       },
       {
         "valid_from": "1871-12-31",
-        "valid_until": null,
+        "valid_until": "2026-12-03",
         "istat_code": "006027",
         "cadastral_code": "B482",
         "official_name": "Camino",
         "italian_name": "Camino",
+        "foreign_name": null,
+        "province_id": "prv-4EAXBQ",
+        "region_id": "reg-XJVQ9D"
+      },
+      {
+        "valid_from": "2026-12-04",
+        "valid_until": null,
+        "istat_code": "006027",
+        "cadastral_code": "B482",
+        "official_name": "Camino Monferrato",
+        "italian_name": "Camino Monferrato",
         "foreign_name": null,
         "province_id": "prv-4EAXBQ",
         "region_id": "reg-XJVQ9D"

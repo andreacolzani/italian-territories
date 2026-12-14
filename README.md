@@ -2,7 +2,7 @@
 
 A day-accurate historical dataset of the Italian **regions**, **provinces** (supra-municipal territorial units, UTS) and **municipalities**, from the Unification of Italy (**1861-03-17**) to today, reconstructed from ISTAT [SITUAS](https://situas.istat.it/) and kept up to date automatically.
 
-**Data last changed: <!-- data-version -->2026-10-07<!-- /data-version -->**
+**Data last changed: <!-- data-version -->2026-12-14<!-- /data-version -->**
 
 The data are checked against ISTAT every week; this date changes only when the data change (a weekly check that finds nothing new leaves it, and the published files, as they are). It is the reference date of the build that produced the current files, and the `YYYYMMDD` of the npm version.
 
